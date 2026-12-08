@@ -1,5 +1,5 @@
 window.PUBLIC_SECTOR_DATA = {
-  "checkedAt": "2026-12-07T13:45:23.859857+08:00",
+  "checkedAt": "2026-12-08T17:26:15.622581+08:00",
   "registration": {
     "title": "2027年度国家公务员考试",
     "opensAt": "2026-10-15T08:00:00+08:00",
@@ -347,6 +347,7 @@ window.PUBLIC_SECTOR_DATA = {
     "provincePages": 31,
     "cityPages": 442,
     "professionalMatches": 7,
-    "errors": []
+    "errors": [],
+    "message": "本次未取得新职位，保留上次结果"
   }
 };
